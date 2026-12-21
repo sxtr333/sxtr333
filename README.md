@@ -148,13 +148,7 @@
   <a href="https://t.me/SXTR_333">
     <img src="https://img.shields.io/badge/Telegram-SXTR__333-111111?style=for-the-badge&logo=telegram&logoColor=white" />
   </a>
-  <a href="https://kwork.ru/user/hoalsudes">
-    <img src="https://img.shields.io/badge/Kwork-Profile-111111?style=for-the-badge&logo=freelancer&logoColor=white" />
-  </a>
-  <a href="https://www.fl.ru/users/hoalsudes/portfolio/">
-    <img src="https://img.shields.io/badge/FL.ru-Portfolio-111111?style=for-the-badge&logo=githubpages&logoColor=white" />
-  </a>
-</p>
+
 
 ---
 
