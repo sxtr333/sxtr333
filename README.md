@@ -39,7 +39,7 @@
 Также есть опыт создания **trading-моделей** и аналитических сервисов для работы с рыночными данными.
 
 Работаю со стеком:
-`Python` · `FastAPI` · `JavaScript` · `C++` · `LLM` · `AI Automation` · `Telegram Bots` · `Parsing` · `API Integrations`
+`Python` · `FastAPI` · `JavaScript` · `GO` · `LLM` · `AI Automation` · `Telegram Bots` · `Parsing` · `API Integrations`
 
 ---
 
