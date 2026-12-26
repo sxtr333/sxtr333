@@ -2,18 +2,18 @@
 
 <h1 align="center">Я</h1>
 
-<h3 align="center">AI/Python-разработчик | Автоматизация | Парсинг | Telegram-боты | FastAPI</h3>
+<h3 align="center">AI/Python-разработчик | Автоматизация | Машинное обучение | Backend</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&size=22&duration=3000&pause=700&color=111111&center=true&vCenter=true&width=760&lines=AI%2FPython+Developer;Telegram+Bots+%E2%80%A2+FastAPI+%E2%80%A2+Automation;Parsing+%E2%80%A2+CRM+%E2%80%A2+API+Integrations;Urban+AI+Analytics+%E2%80%A2+3D+Territory+Models;fall.+learn.+build.+repeat" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&size=22&duration=3000&pause=700&color=111111&center=true&vCenter=true&width=760&lines=AI%2FPython+Developer;Machine+Learning+%E2%80%A2+LLM+%E2%80%A2+Automation;Backend+%E2%80%A2+FastAPI+%E2%80%A2+Mobile+Development;Urban+AI+Analytics+%E2%80%A2+3D+Territory+Models;fall.+learn.+build.+repeat" alt="Typing SVG" />
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-111111?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/FastAPI-111111?style=for-the-badge&logo=fastapi&logoColor=white" />
-  <img src="https://img.shields.io/badge/Telegram_Bots-111111?style=for-the-badge&logo=telegram&logoColor=white" />
-  <img src="https://img.shields.io/badge/AI_Automation-111111?style=for-the-badge&logo=openai&logoColor=white" />
-  <img src="https://img.shields.io/badge/API_Integrations-111111?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/PyTorch-111111?style=for-the-badge&logo=pytorch&logoColor=white" />
+  <img src="https://img.shields.io/badge/Flutter-111111?style=for-the-badge&logo=flutter&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker-111111?style=for-the-badge&logo=docker&logoColor=white" />
 </p>
 
 <p align="center">
@@ -30,29 +30,31 @@
 
 ## 🚀 Чем я занимаюсь
 
-Я занимаюсь разработкой **AI-решений под реальные задачи**: от Telegram-ботов и парсинга данных до CRM-систем, backend-сервисов, аналитических моделей и AI-инструментов для бизнеса.
+Занимаюсь разработкой на Python, машинным обучением и автоматизацией. Работаю с данными, нейросетями, разрабатываю backend-сервисы, Telegram-ботов и мобильные приложения.
 
-Имею опыт парсинга данных с **Avito, ЦИАН** и других похожих площадок, включая сайты со сложной структурой, регистрацией, динамическими страницами и нестандартной логикой. За счёт этого можно собирать реальные данные и строить на их основе более точные и полезные AI-модели.
+Есть опыт работы с большими объёмами объявлений с Avito, ЦИАН и других площадок. Занимался сбором и обработкой данных, сравнением объектов недвижимости и автомобилей, разработкой аналитических инструментов на их основе.
 
-Могу разработать **CRM-систему** с нужной логикой, интеграциями и автоматизацией под конкретный бизнес-процесс.
+Отдельное направление моей деятельности связано с применением искусственного интеллекта в градостроительстве, исследованием территорий и подготовкой материалов для архитектурных команд.
 
-Также есть опыт создания **trading-моделей** и аналитических сервисов для работы с рыночными данными.
+В свободное время люблю экспериментировать. Мне интересно разобраться, как устроена технология, а потом попробовать собрать на её основе что-нибудь своё. Иногда из таких экспериментов вырастают проекты, которыми я занимаюсь по несколько месяцев.
 
 Работаю со стеком:
-`Python` · `FastAPI` · `JavaScript` · `GO` · `LLM` · `AI Automation` · `Telegram Bots` · `Parsing` · `API Integrations`
+
+`Python` · `FastAPI` · `JavaScript` · `Go` · `Dart` · `Flutter` · `SQL` · `Docker` · `PyTorch` · `LLM`
 
 ---
 
 ## 🧠 Мои умения
 
-* 🤖 AI-боты и ассистенты для бизнеса
+* 🤖 Разработка AI-ассистентов и Telegram-ботов
 * 🎙️ Голосовые AI-ассистенты для звонков с естественным звучанием
-* 📊 Парсинг и анализ данных с сайтов
-* 🏠 Модели и аналитика на основе данных Avito / ЦИАН
-* ⚙️ CRM-системы и интеграции под ваши задачи
-* 📈 Trading-модели и аналитические сервисы
-* 🌐 Backend-сервисы на FastAPI
-* 🔗 Интеграции с API, Telegram, таблицами и внешними сервисами
+* 📊 Парсинг, обработка и анализ данных
+* 🧠 Обучение и тестирование моделей машинного обучения
+* 🏠 Аналитика рынка недвижимости и автомобилей
+* 📱 Разработка мобильных приложений на Flutter
+* ⚙️ CRM-системы и автоматизация бизнес-процессов
+* 🌐 Backend-сервисы, REST API и интеграции
+* 🖥️ Развёртывание локальных языковых моделей и работа с GPU
 * 🏙️ AI-аналитика территорий и подготовка данных для проектных команд
 
 ---
@@ -71,87 +73,84 @@
 
 ### Кейс: Rybnoye Photogrammetry
 
-**Rybnoye Photogrammetry** — проект по подготовке геопространственных материалов для анализа городской территории в рамках благоустройства.
+**Rybnoye Photogrammetry** представляет собой проект по подготовке геопространственных материалов для анализа городской территории в рамках благоустройства.
 
 Моя роль в проекте:
 
 * **AI-аналитика**
-* **исследование территорий при помощи AI**
-* **подготовка данных**
-* работа с материалами аэрофотосъёмки
-* подготовка аналитической базы для архитектурной команды
+* **Исследование территорий при помощи AI**
+* **Подготовка данных**
+* Работа с материалами аэрофотосъёмки
+* Подготовка аналитической базы для архитектурной команды
 
 Что использовалось в проекте:
 
-* ортофотопланы высокого разрешения
+* Ортофотопланы высокого разрешения
 * DSM / цифровая модель поверхности
 * 3D mesh / FBX-модели территории
-* анализ городской среды и покрытия территории
-* подготовка материалов для проектных решений
+* Анализ городской среды и покрытия территории
+* Подготовка материалов для проектных решений
 
 <p align="center">
-  <a href="https://github.com/sxtr333/rybnoye-photogrammetry">
+  <a href="https://github.com/sxtr333/Rybnoye-Photogrammetry-Forge">
     <img src="https://img.shields.io/badge/Open_Case-Rybnoye_Photogrammetry-111111?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
 
 ---
 
-## 🧩 Проекты
+## 🧩 Избранные проекты
 
-| Проект | Описание |
-| --- | --- |
-| [Rybnoye Photogrammetry](https://github.com/sxtr333/rybnoye-photogrammetry) | AI/геоаналитика, фотограмметрия, orthophoto, DSM и 3D-модели для анализа городской территории |
-| [Avito Analysis AI](https://github.com/sxtr333/Avito-analysis-AI) | Парсинг и аналитика данных с Avito |
-| [Georgia Cars AI](https://github.com/sxtr333/GEORGIA_CARS_AI) | Аналитика автомобилей и расчёт потенциальной выгоды |
-| [Trading AI](https://github.com/sxtr333/TRADING_AI_2X_PER_YEAR) | Исследовательская trading-модель и аналитика рыночных данных |
+### 📱 AtriumForge
 
----
+**Мобильное приложение для закрытого клуба**
 
-## 🎓 Обучение и сертификаты
+Над этим приложением я работал несколько месяцев. Задача заключалась в том, чтобы собрать в одном месте всё, что нужно участникам закрытого сообщества.
 
-**[Neural University](https://neural-university.ru/)** — курс **«AI/ML-разработчик»**  
-**Кунин Савва Владиславович** · **25.08.2024 — 03.08.2026**
+Личные кабинеты, общение между участниками, прямые эфиры, медиатека, подписки и панель управления для администрации.
 
-Полная программа: Python, NumPy, Keras, TensorFlow, PyTorch, AutoML, компьютерное зрение, NLP, LLM / prompt engineering, LangChain, GigaChat, классическое ML, Linux, FastAPI, Docker, SQL, Spark, AirFlow, MLOps, Kafka, Kubernetes.
+В процессе разработки пришлось поработать как с мобильной частью приложения, так и с серверной. Продумать, как пользователи будут взаимодействовать друг с другом, как организовать доступ к материалам и управление контентом.
+
+На GitHub выложил отдельную открытую версию проекта с демонстрационными данными. Приложение можно запустить и посмотреть изнутри без подключения к основному серверу.
+
+`Flutter` · `Dart` · `Riverpod` · `Node.js` · `Express` · `Docker`
 
 <p align="center">
-  <a href="certificates/neural-university-ai-ml.pdf">
-    <img width="650" alt="Сертификат Neural University — AI/ML-разработчик" src="certificates/neural-university-ai-ml.png" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="certificates/neural-university-ai-ml.pdf">
-    <img src="https://img.shields.io/badge/Сертификат-AI%2FML--разработчик-111111?style=for-the-badge" />
-  </a>
-  <a href="https://neural-university.ru/">
-    <img src="https://img.shields.io/badge/Neural_University-Терра_ЭйАй-111111?style=for-the-badge" />
+  <a href="https://github.com/sxtr333/AtriumForge">
+    <img src="https://img.shields.io/badge/Open_Project-AtriumForge-111111?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
 
 ---
 
-## 📄 Резюме
+### 🧠 PsyForge
+
+**Виртуальная лаборатория для исследования поведения человека с помощью AI**
+
+Один из самых интересных для меня личных проектов.
+
+В какой-то момент мне стало интересно, насколько по-разному могла бы сложиться жизнь одного человека, если бы в определённые моменты он принимал другие решения, получал другой опыт или иначе воспринимал происходящее.
+
+Так появилась идея создать виртуального персонажа и смоделировать несколько вариантов его жизни.
+
+В проекте реализованы восемь отдельных сценариев развития одной личности. Можно наблюдать за изменениями в поведении персонажа, его реакциями, диалогами и отношениями с окружающими.
+
+Для визуализации экспериментов я разработал трёхмерную сцену в Godot. В ней можно перемещаться по хронологии событий, переключаться между сценариями и сравнивать одни и те же моменты.
+
+Проект объединяет программирование, психологию, языковые модели и трёхмерную визуализацию. Пока это исследовательский эксперимент, который я продолжаю развивать из личного интереса.
+
+`Python` · `LLM` · `Godot` · `GDScript` · `3D Visualization` · `Behavior Simulation`
 
 <p align="center">
-  <a href="resume/resume.docx">
-    <img src="https://img.shields.io/badge/Скачать_резюме-DOCX-111111?style=for-the-badge&logo=googledocs&logoColor=white" />
+  <a href="https://github.com/sxtr333/PsyForge">
+    <img src="https://img.shields.io/badge/Open_Project-PsyForge-111111?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
 
 ---
 
-## 📫 Контакты
+### 📈 TradeForge
 
-<p align="center">
-  <a href="https://t.me/SXTR_333">
-    <img src="https://img.shields.io/badge/Telegram-SXTR__333-111111?style=for-the-badge&logo=telegram&logoColor=white" />
-  </a>
+**Исследование финансовых рынков при помощи машинного обучения**
 
-
----
-
-<p align="center">
-  <b>fall. learn. build. repeat</b>
-</p>
+Мне всегда было интересно, насколько хорошо нейросети способны находить закономерности в движении рынка и можно ли использовать их для принятия торгов
