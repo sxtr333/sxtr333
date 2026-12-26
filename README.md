@@ -23,7 +23,7 @@
 </p>
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sxtr333&layout=compact&hide_border=true&theme=default&langs_count=6" />
+  <img height="165" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=sxtr333&layout=compact&hide_border=true&theme=default&langs_count=6" />
 </p>
 
 ---
